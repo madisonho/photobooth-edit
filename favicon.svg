@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- a booth camera lens on black enamel, in silver greys -->
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#151515"/>
+  <rect x="5" y="5" width="54" height="54" rx="9" fill="none" stroke="#5a5a58" stroke-width="1.5"/>
+  <circle cx="32" cy="34" r="20" fill="#2a2a2a" stroke="#c9c9c5" stroke-width="3"/>
+  <circle cx="32" cy="34" r="13.5" fill="#0b0b0b" stroke="#7d7d7a" stroke-width="2"/>
+  <circle cx="32" cy="34" r="7" fill="#000" stroke="#3c3c3a" stroke-width="1.5"/>
+  <circle cx="27.5" cy="29.5" r="3" fill="#f2f2ee"/>
+  <circle cx="50" cy="13" r="3.2" fill="#f2f2ee"/>
+</svg>
